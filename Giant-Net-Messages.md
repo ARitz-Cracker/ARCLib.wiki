@@ -35,7 +35,7 @@ Step 2: Send the message!
     * per: If `err == ARCLib.NET_UPLOADING`, this will show the progress of the upload as a value between 0 and 1.
 
 Step 3: Receive the message
-* Call ARCLib.ReceiveBigMessage(name,function(err,per,msg,ply) end)
+* Call `ARCLib.ReceiveBigMessage(name,function(err,per,msg,ply) end)`
   * name: The unique identifier for the message. (Case sensitive)
   * callback: The function that is called when the message is received
     * err: The current status of the net message. This will be `ARCLib.NET_COMPLETE` once it's sent
