@@ -18,7 +18,7 @@ Next, Use the `RT_OBJECT` However you wish! Here's the functions it uses:
 * `IsValid(RT_OBJECT)`: Checks to see if your `RT_OBJECT` was deleted or not
 * `RT_OBJECT:SetPos(pos)`: Sets the camera's position
 * `RT_OBJECT:SetAngles(ang)`: Sets the camera's direction
-* `RT_OBJECT:SetPosCallback(function() return pos,ang end)`: This allows you to update the RT Camera's position right before it's draw. If you want to "parent" an RT Camera to an object, you should move the camera here.
+* `RT_OBJECT:SetPosCallback(function() return pos,ang end)`: This allows you to update the RT Camera's position right before it renders. If you want to "parent" an RT Camera to an object, you should move the camera here.
 * `RT_OBJECT:SetFunc2D(function() end)`: This basically allows you to create a HUD for your RT Camera. Treat your callback function as a `HUDPaint` hook.
 * `RT_OBJECT:SetFunc3D(function() end)`: Sets up a 3D rendering context This gets called after the world is rendered but before the Func2D
 * `RT_OBJECT:SetFunc(function() end)`: Overrides the world rendering completely. Feel free to cam.Start2D and cam.Start3D here as you please.
